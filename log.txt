@@ -1,0 +1,54 @@
+rfarragher1646::NEW USER
+Unknown User::BAD PASS
+Unknown User::BAD PASS
+rfarragher1646::BAD PASS
+rfarragher1646::OK
+rfarragher1646::OK
+sjobs2549::NEW USER
+sjobs2549::OK
+sjobs2549::UPDATE
+Unknown User::BAD PASS
+sjobs2488::NEW USER
+sjobs2488::OK
+bwayne7480::NEW USER
+Unknown User::BAD PASS
+bwayne7480::OK
+bwayne7480::UPDATE
+rfarragher1646::OK
+rfarragher1646::OK
+rfarragher1646::UPDATE
+rfarragher1646::UPDATE
+rfarragher1646::OK
+rfarragher1646::UPDATE
+bstar4986::NEW USER
+bstar4986::OK
+bstar4986::UPDATE
+Unknown User::BAD PASS
+rfarragher1094::NEW USER
+rfarragher1094::OK
+sjobs8814::NEW USER
+sjobs8814::OK
+sjobs8814::UPDATE
+rfarragher8933::NEW USER
+rfarragher8933::OK
+rfarragher8933::UPDATE
+rfarragher8933::OK
+bwayne6269::NEW USER
+bwayne6269::OK
+bwayne6269::UPDATE
+mpenta5142::NEW USER
+mpenta5142::OK
+mpenta5142::UPDATE
+s5453::NEW USER
+jdoe8448::NEW USER
+mpenta5142::OK
+mpenta5142::UPDATE
+gramsey2957::NEW USER
+mpenta5142::OK
+klong9979::NEW USER
+Unknown User::BAD PASS
+klong9979::OK
+klong9979::UPDATE
+klong9979::OK
+rgentile8528::NEW USER
+rgentile8528::OK
